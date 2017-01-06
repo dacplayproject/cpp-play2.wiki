@@ -39,6 +39,11 @@ OS X Build Instructions
    brew install libtool
    ```
 
+6.5 Dependency on curl
+   ```
+   brew install curl
+   ```
+
 7. Clone the ledger repository:
    ```
    git clone https://github.com/artwook/ledger.git
