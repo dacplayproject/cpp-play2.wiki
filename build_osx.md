@@ -89,3 +89,6 @@ OS X Build Instructions
         CPPFLAGS: -I/usr/local/opt/boost@1.60/include
     ```
 
+    ```
+    cmake -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl -DOPENSSL_LIBRARIES=/usr/local/opt/openssl/lib -DBOOST_LIBRARYDIR=/usr/local/opt/boost@1.60/lib -DBOOST_ROOT=/usr/local/opt/boost@1.60 ../cpp-play2/
+    ```
