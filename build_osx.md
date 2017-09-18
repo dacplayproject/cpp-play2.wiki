@@ -73,6 +73,7 @@ OS X Build Instructions
    ```
 
    the latest boost package conflicts with this version of graphene. If you try to build with the last boost package, you get this compile error:
+
    ```
    user-users-iMac:graphene crasch$ make install
 [  5%] Built target udt
@@ -115,6 +116,7 @@ make: *** [all] Error 2
     ```
 
     Try to install boost under 1.60:
+
     ```
 brew install boost@1.60
     ```
